@@ -1,0 +1,526 @@
+Patch File for DeHackEd v3.0
+# Created with WhackEd4 1.3.2
+# Note: Use the pound sign ('#') to start comment lines.
+
+Doom version = 19
+Patch format = 6
+
+Thing 2 (Trooper)
+Name = Possessed Soldier
+
+Thing 3 (Sargeant)
+Name = Possessed Sergeant
+
+Thing 4 (Archvile)
+Name = Archvile
+
+Thing 11 (Chaingun Sargeant)
+Name = Possessed Commando
+
+Thing 15 (Cacodemon)
+Blood Color = 3
+
+Thing 16 (Baron of Hell)
+Blood Color = 2
+
+Thing 18 (Hell Knight)
+Blood Color = 2
+
+Thing 19 (Lost Soul)
+Bits = 541190
+
+Thing 23 (Pain Elemental)
+Blood Color = 8
+
+Thing 38 (Bullet puff)
+Bits = 528
+
+Frame 8
+Sprite subnumber = 4
+
+Frame 14
+Sprite subnumber = 3
+Duration = 5
+
+Frame 15
+Duration = 5
+
+Frame 17
+Duration = 6
+
+Frame 25
+Duration = 5
+
+Frame 28
+Duration = 2
+
+Frame 30
+Duration = 3
+Next frame = 1
+
+Frame 31
+Duration = 4
+Next frame = 30
+
+Frame 47
+Duration = 3
+Next frame = 1
+
+Frame 48
+Next frame = 47
+
+Frame 52
+Duration = 2
+Next frame = 432
+
+Frame 53
+Sprite subnumber = 0
+Duration = 2
+Next frame = 433
+
+Frame 55
+Duration = 3
+
+Frame 56
+Sprite subnumber = 32770
+Duration = 3
+
+Frame 60
+Sprite subnumber = 0
+Next frame = 65
+
+Frame 61
+Duration = 4
+
+Frame 63
+Next frame = 66
+Duration = 5
+
+Frame 64
+Sprite subnumber = 3
+Next frame = 61
+
+Frame 65
+Sprite subnumber = 2
+Next frame = 64
+
+Frame 66
+Sprite subnumber = 32769
+
+Frame 71
+Duration = 2
+Next frame = 230
+
+Frame 72
+Sprite subnumber = 0
+Duration = 2
+Next frame = 231
+
+Frame 94
+Sprite subnumber = 32769
+
+Frame 95
+Sprite subnumber = 32770
+
+Frame 96
+Sprite subnumber = 32771
+
+Frame 99
+Duration = 5
+Next frame = 319
+
+Frame 101
+Duration = 3
+Next frame = 106
+
+Frame 104
+Duration = 5
+Next frame = 319
+
+Frame 106
+Duration = 3
+
+Frame 128
+Duration = 5
+
+Frame 129
+Duration = 5
+
+Frame 174
+Sprite subnumber = 21
+
+Frame 175
+Sprite subnumber = 22
+
+Frame 185
+Sprite subnumber = 32773
+Duration = 4
+
+Frame 186
+Duration = 12
+
+Frame 207
+Sprite subnumber = 21
+
+Frame 208
+Sprite subnumber = 22
+
+Frame 218
+Duration = 8
+
+Frame 219
+Duration = 12
+
+Frame 227
+Next frame = 195
+
+Frame 228
+Sprite number = 45
+Sprite subnumber = 6
+Duration = 2
+Next frame = 617
+
+Frame 229
+Sprite number = 45
+Sprite subnumber = 6
+Duration = 2
+Next frame = 618
+
+Frame 230
+Sprite number = 11
+Sprite subnumber = 1
+Duration = 2
+Next frame = 72
+
+Frame 231
+Sprite number = 11
+Sprite subnumber = 1
+Duration = 2
+Next frame = 73
+
+Frame 318
+Duration = 5
+
+Frame 319
+Duration = 3
+
+Frame 320
+Duration = 3
+Next frame = 101
+
+Frame 335
+Sprite subnumber = 1
+Duration = 4
+
+Frame 336
+Duration = 4
+
+Frame 337
+Duration = 4
+
+Frame 339
+Sprite subnumber = 10
+Duration = 5
+
+Frame 340
+Duration = 5
+
+Frame 341
+Sprite subnumber = 32777
+Duration = 5
+
+Frame 342
+Sprite subnumber = 11
+Duration = 15
+
+Frame 360
+Duration = 5
+
+Frame 361
+Duration = 5
+
+Frame 417
+Duration = 2
+Next frame = 430
+
+Frame 418
+Sprite subnumber = 32773
+Duration = 2
+Next frame = 431
+
+Frame 419
+Sprite subnumber = 4
+
+Frame 429
+Next frame = 195
+
+Frame 430
+Sprite subnumber = 4
+Duration = 2
+Next frame = 418
+
+Frame 431
+Sprite subnumber = 4
+Duration = 2
+Next frame = 419
+
+Frame 432
+Sprite number = 7
+Sprite subnumber = 1
+Duration = 2
+Next frame = 53
+
+Frame 433
+Sprite number = 7
+Sprite subnumber = 1
+Duration = 2
+Next frame = 54
+
+Frame 527
+Sprite subnumber = 15
+
+Frame 528
+Sprite subnumber = 16
+
+Frame 599
+Sprite subnumber = 32777
+
+Frame 600
+Sprite subnumber = 32778
+
+Frame 615
+Sprite subnumber = 0
+
+Frame 616
+Sprite subnumber = 32775
+Duration = 2
+Next frame = 228
+
+Frame 617
+Duration = 2
+Next frame = 229
+
+Frame 618
+Sprite subnumber = 32774
+
+Frame 648
+Sprite subnumber = 32775
+
+Frame 649
+Sprite subnumber = 32774
+
+Frame 650
+Sprite subnumber = 32774
+
+Frame 803
+Duration = 6
+
+Frame 811
+Duration = 6
+
+Frame 812
+Duration = 6
+Next Frame = 600
+
+Frame 816
+Sprite subnumber = 32768
+
+Frame 817
+Sprite subnumber = 32769
+
+Frame 818
+Sprite subnumber = 32770
+
+Frame 819
+Sprite subnumber = 32771
+
+Frame 820
+Sprite subnumber = 32770
+
+Frame 821
+Sprite subnumber = 32769
+
+Frame 852
+Sprite subnumber = 0
+
+Frame 862
+Sprite subnumber = 0
+Next frame = 866
+
+Frame 863
+Sprite subnumber = 1
+
+Frame 864
+Sprite subnumber = 2
+Next frame = 867
+
+Frame 865
+Sprite subnumber = 3
+Next frame = 862
+
+Frame 866
+Sprite subnumber = 4
+Next frame = 863
+
+Frame 867
+Sprite subnumber = 5
+Next frame = 865
+
+Weapon 2 (Shotgun)
+Firing frame = 31
+
+Weapon 8 (Super-shotgun)
+Firing frame = 48
+
+Pointer 37 (Frame 56)
+Codep Frame = 17
+
+Pointer 42 (Frame 61)
+Codep Frame = 1
+
+Pointer 45 (Frame 65)
+Codep Frame = 61
+
+Pointer 109 (Frame 228)
+Codep Frame = 184
+
+Pointer 110 (Frame 229)
+Codep Frame = 184
+
+Pointer 234 (Frame 417)
+Codep Frame = 185
+
+Pointer 235 (Frame 418)
+Codep Frame = 185
+
+Pointer 240 (Frame 430)
+Codep Frame = 184
+
+Pointer 241 (Frame 431)
+Codep Frame = 184
+
+Text 43 17
+You need a blue key to activate this objectBlue Key Required
+
+Text 42 16
+You need a red key to activate this objectRed Key Required
+
+Text 45 19
+You need a yellow key to activate this objectYellow Key Required
+
+Text 37 17
+You need a blue key to open this doorBlue Key Required
+
+Text 39 19
+You need a yellow key to open this doorYellow Key Required
+
+Text 36 16
+You need a red key to open this doorRed Key Required
+
+Text 20 23
+Picked up the armor.Body Armor (100AP, 33%)
+
+Text 24 27
+Picked up the MegaArmor!Combat Armor! (200 AP, 50%)
+
+Text 25 19
+Picked up a health bonus.Health Bonus (1 HP)
+
+Text 25 18
+Picked up an armor bonus.Armor Bonus (1 AP)
+
+Text 25 12
+Picked up a blue keycard.Blue Keycard
+
+Text 27 14
+Picked up a yellow keycard.Yellow Keycard
+
+Text 24 11
+Picked up a red keycard.Red Keycard
+
+Text 27 14
+Picked up a blue skull key.Blue Skull Key
+
+Text 29 16
+Picked up a yellow skull key.Yellow Skull Key
+
+Text 26 13
+Picked up a red skull key.Red Skull Key
+
+Text 21 12
+Picked up a stimpack.IFAK (10 HP)
+
+Text 41 40
+Picked up a medikit that you REALLY need!Trauma Kit (25 HP) that you REALLY need!
+
+Text 20 18
+Picked up a medikit.Trauma kit (25 HP)
+
+Text 24 19
+Radiation Shielding SuitChem/FR Hazard Suit
+
+Text 25 20
+Light Amplification VisorNight Vision Goggles
+
+Text 17 15
+Picked up a clip.Pistol Magazine
+
+Text 27 27
+Picked up a box of bullets.Pistol Ammo Box (50 rounds)
+
+Text 19 10
+Picked up a rocket.One Rocket
+
+Text 27 19
+Picked up a box of rockets.Box of five rockets
+
+Text 25 20
+Picked up an energy cell.Energy Cell (20k Ah)
+
+Text 30 26
+Picked up an energy cell pack.Energy Cell Pack (100k AH)
+
+Text 27 23
+Picked up 4 shotgun shells.Shotgun Ammo (4 shells)
+
+Text 34 28
+Picked up a box of shotgun shells.Shotgun Ammo box (20 shells)
+
+Text 34 27
+Picked up a backpack full of ammo!Backpack (2x Ammo capacity)
+
+Text 30 13
+You got the BFG9000!  Oh, yes.Bagged a BFG!
+
+Text 21 14
+You got the chaingun!Secured an SMG
+
+Text 28 20
+A chainsaw!  Find some meat!Collected a chainsaw
+
+Text 28 27
+You got the rocket launcher!Retrieved a rocket launcher
+
+Text 23 23
+You got the plasma gun!Procured a plasma rifle
+
+Text 20 17
+You got the shotgun!Snagged a shotgun
+
+Text 26 22
+You got the super shotgun!Seized a super shotgun
+
+Text 22 11
+Degreelessness Mode OnGod mode On
+
+Text 23 12
+Degreelessness Mode OffGod mode off
+
+Text 21 20
+Very Happy Ammo AddedKeys, Firearms, Ammo
+
+Text 19 9
+No Clipping Mode ONNoclip On
+
+Text 20 10
+No Clipping Mode OFFNoclip off
